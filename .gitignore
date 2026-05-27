@@ -1,0 +1,20 @@
+# Ejecutables y compilados
+build/
+*.o
+*.out
+*.exe
+
+# Imagenes generadas pesadas
+*.ppm
+
+# Archivos de prueba
+test_openmp
+test_openmp.cpp
+
+# Python
+venv/
+__pycache__/
+*.pyc
+
+# Temporales
+.DS_Store
